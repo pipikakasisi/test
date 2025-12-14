@@ -1,1 +1,1 @@
-prin('popa')
+print('popa')
